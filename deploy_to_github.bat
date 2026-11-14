@@ -1,6 +1,6 @@
 @echo off
 echo ==============================================
-echo   Deploying Portfolio to avinashreddych21/portfolio
+echo   Deploying Portfolio to avinashreddych21.github.io
 echo ==============================================
 git status
 echo.
@@ -14,15 +14,13 @@ echo.
 if %ERRORLEVEL% EQU 0 (
     echo ==============================================
     echo   SUCCESS! Pushed to GitHub.
-    echo   Once DNS propagates, your site will be live:
-    echo   https://avinash.live
+    echo   Your site is live at:
+    echo   https://avinashreddych21.github.io
     echo ==============================================
 ) else (
     echo ==============================================
-    echo   If push failed because the repo does not exist:
-    echo   1. Visit https://github.com/new
-    echo   2. Name it "portfolio" and click "Create repository"
-    echo   3. Run this script again!
+    echo   Push failed. Please check your internet connection
+    echo   or GitHub credentials.
     echo ==============================================
 )
 pause
