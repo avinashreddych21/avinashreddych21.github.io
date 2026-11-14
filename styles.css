@@ -236,8 +236,9 @@ body.dark-mode .cursor-outline {
 }
 
 .top-nav-right {
-  max-width: 580px;
+  max-width: 480px;
   text-align: right;
+  padding-right: 36px;
 }
 
 .tagline-bio {
