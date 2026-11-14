@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avinash Reddy — Creative Developer & Computer Science Engineer</title>
+  <meta name="description" content="Portfolio of Chinthalacheruvu Avinash Reddy — Computer Science & Engineering Undergraduate at SRM University Amaravati (CGPA 9.35). Full-Stack Developer, C++, Java, Machine Learning & Gen AI Engineer." />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%2318181b'/><text x='50' y='65' font-size='48' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'>AR</text></svg>" />
+
+  <!-- Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="light">
+
+  <!-- Custom Cursor Glow -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <!-- Audio feedback toggle (silent by default, click to enable) -->
+  <button id="soundToggle" class="sound-toggle-btn" aria-label="Toggle Sound Effects" title="Enable UI audio feedback">
+    <i data-lucide="volume-x"></i>
+  </button>
+
+  <!-- Top Announcement / Availability Header -->
+  <header class="top-nav-bar" id="topNavBar">
+    <div class="top-nav-left">
+      <span class="status-indicator">
+        <span class="status-pulse"></span>
+        <span class="status-ping"></span>
+      </span>
+      <span class="brand-code">&copy; Code by <strong>Avinash</strong></span>
+    </div>
+    <div class="top-nav-right">
+      <p class="tagline-bio">
+        B.Tech Computer Science undergraduate at SRM University, Amaravati (CGPA 9.35).
+        Passionate about scalable systems, Java, Machine Learning, Gen AI &amp; modern web experiences.
+      </p>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="page-container">
+
+    <!-- ========================================================
+         HERO SECTION (Matches Figma Frame 1)
+         ======================================================== -->
+    <section class="hero-section" id="home">
+      <div class="hero-studio-card">
+
+        <!-- Giant Animated Watermark Typography (Skills & Roles from Resume) -->
+        <div class="hero-watermark-container" aria-hidden="true">
+          <div class="hero-watermark-track">
+            <span class="hero-watermark-text">CREATIVE DEVELOPER &bull; AI &amp; ML ENGINEER &bull; FULL-STACK DEVELOPER &bull; C++ &amp; DSA &bull; PYTHON &amp; JAVA &bull; RELATIONAL DBMS &bull;&nbsp;</span>
+            <span class="hero-watermark-text">CREATIVE DEVELOPER &bull; AI &amp; ML ENGINEER &bull; FULL-STACK DEVELOPER &bull; C++ &amp; DSA &bull; PYTHON &amp; JAVA &bull; RELATIONAL DBMS &bull;&nbsp;</span>
+          </div>
+        </div>
+
+        <!-- Floating Action Arrow Top-Right -->
+        <a href="#projects" class="hero-arrow-btn" aria-label="View Projects" title="Explore Projects">
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+
+        <!-- Center 3D Flip Portrait Area (animate.jpeg flips to photo.jpeg seamlessly) -->
+        <div class="hero-portrait-stage">
+          <div class="portrait-ambient-glow"></div>
+          
+          <div class="portrait-flip-card" id="portraitFlipCard" role="button" tabindex="0" aria-label="Portrait of Avinash Reddy">
+            <div class="flip-card-inner">
+              
+              <!-- Front Face: 3D Animated Character (animate.jpeg, full vibrant color) -->
+              <div class="flip-card-face flip-card-front">
+                <img 
+                  src="assets/img/animated.jpeg" 
+                  alt="Chinthalacheruvu Avinash Reddy — 3D Animated Avatar" 
+                  class="portrait-img-animated" 
+                  id="portraitAnimated" 
+                />
+              </div>
+
+              <!-- Back Face: Real Photo (photo.jpeg, clean studio portrait) -->
+              <div class="flip-card-face flip-card-back">
+                <img 
+                  src="assets/img/photo.jpeg" 
+                  alt="Chinthalacheruvu Avinash Reddy — Real Portrait" 
+                  class="portrait-img-real" 
+                  id="portraitReal" 
+                />
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Portrait Badge -->
+          <div class="portrait-badge">
+            <span class="badge-role">Avinash Reddy</span>
+            <span class="badge-sub">SRM '28 &bull; CGPA 9.35</span>
+          </div>
+        </div>
+
+        <!-- Floating Dock Navigation Bar (macOS / Dynamic Island Style) -->
+        <nav class="floating-dock" id="floatingDock" aria-label="Main Navigation">
+          <div class="dock-backdrop"></div>
+          <ul class="dock-items">
+            <li class="dock-item">
+              <a href="#home" class="dock-link active" data-tooltip="Home" aria-label="Home">
+                <span class="dock-icon-box">
+                  <i data-lucide="home"></i>
+                </span>
+                <span class="dock-tooltip">Home</span>
+              </a>
+            </li>
+            <li class="dock-item">
+              <a href="#about" class="dock-link" data-tooltip="About" aria-label="About">
+                <span class="dock-icon-box">
+                  <i data-lucide="user"></i>
+                </span>
+                <span class="dock-tooltip">About</span>
+              </a>
+            </li>
+            <li class="dock-item">
+              <a href="#research" class="dock-link" data-tooltip="Research Paper" aria-label="Research">
+                <span class="dock-icon-box">
+                  <i data-lucide="book-open"></i>
+                </span>
+                <span class="dock-tooltip">Research</span>
+              </a>
+            </li>
+            <li class="dock-item">
+              <a href="#skills" class="dock-link" data-tooltip="Skills Bento" aria-label="Skills">
+                <span class="dock-icon-box">
+                  <i data-lucide="terminal"></i>
+                </span>
+                <span class="dock-tooltip">Skills</span>
+              </a>
+            </li>
+            <li class="dock-item">
+              <a href="#projects" class="dock-link" data-tooltip="Projects" aria-label="Projects">
+                <span class="dock-icon-box">
+                  <i data-lucide="layout-grid"></i>
+                </span>
+                <span class="dock-tooltip">Projects</span>
+              </a>
+            </li>
+            <li class="dock-item">
+              <a href="assets/docs/Avinash_Reddy_Resume.docx" download="Avinash_Reddy_Resume.docx" class="dock-link" data-tooltip="Download Resume" aria-label="Resume">
+                <span class="dock-icon-box">
+                  <i data-lucide="file-text"></i>
+                </span>
+                <span class="dock-tooltip">Resume</span>
+              </a>
+            </li>
+            <li class="dock-item">
+              <a href="https://github.com/avinashreddych21" target="_blank" rel="noopener noreferrer" class="dock-link" data-tooltip="GitHub" aria-label="GitHub Profile">
+                <span class="dock-icon-box">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </span>
+                <span class="dock-tooltip">GitHub</span>
+              </a>
+            </li>
+            <li class="dock-item">
+              <a href="https://www.linkedin.com/in/avinash-reddy-b5ba6833a/" target="_blank" rel="noopener noreferrer" class="dock-link" data-tooltip="LinkedIn" aria-label="LinkedIn Profile">
+                <span class="dock-icon-box">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </span>
+                <span class="dock-tooltip">LinkedIn</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+    </section>
+
+    <!-- ========================================================
+         ABOUT SECTION (Matches Figma Editorial 2-Col Layout)
+         ======================================================== -->
+    <section class="about-section" id="about">
+      <div class="about-grid">
+        <div class="about-col-left">
+          <p class="about-lead">
+            Driven by curiosity and a deep passion for engineering, I design and build scalable, 
+            high-performance software systems, intelligent Machine Learning &amp; Generative AI models, and intuitive digital experiences.
+          </p>
+        </div>
+        <div class="about-col-right">
+          <p class="about-supporting">
+            The intersection of algorithmic problem solving, clean system design, and modern AI-driven user experiences 
+            is where I do my best work. Currently pursuing my B.Tech in CSE at <strong>SRM University, Amaravati (9.35 CGPA)</strong>, 
+            I engineer robust solutions across C++, Java, Python, Machine Learning, and responsive full-stack web platforms.
+          </p>
+          <div class="about-cta-row">
+            <a href="#research" class="editorial-link">
+              <span>Explore my accepted research publication</span>
+              <span class="circle-arrow-mini"><i data-lucide="arrow-right"></i></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         RESEARCH SECTION (Highlighted Spotlight — Lead Author & 2-Line Brief)
+         ======================================================== -->
+    <section class="research-section" id="research">
+      <div class="research-highlight-card">
+        <div class="research-ambient-glow"></div>
+        <div class="research-meta-header">
+          <span class="badge-status-accepted">
+            <span class="status-pulse-dot"></span>
+            ACCEPTED RESEARCH PUBLICATION &bull; IEEE
+          </span>
+          <span class="badge-lead-author">
+            <i data-lucide="award"></i>
+            Lead Author: Chinthalacheruvu Avinash Reddy
+          </span>
+        </div>
+
+        <h2 class="research-title-compact">
+          Graph-Conditioned Decision Transformers for Automated Classical Dance Generation
+        </h2>
+
+        <p class="research-brief-twolines">
+          Pioneered a graph-conditioned Decision Transformer framework combining GATv2 with motion graphs for automated Kuchipudi dance choreography.<br />
+          Trained on 65 performance videos across 24,491 frames to achieve 100% transition validity and real-time motion generation.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         PROJECTS SECTION (Matches Figma Frame 1 & 3)
+         ======================================================== -->
+    <section class="projects-section" id="projects">
+      <div class="section-header">
+        <span class="section-kicker">SELECTED ENGINEERING WORKS</span>
+        <h2 class="section-title">welcome to my realm of wild projects and awesome creations</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: ShopEZ — Full-Stack E-Commerce Platform -->
+        <article class="project-card" data-project="shopez">
+          <div class="project-card-banner banner-shopez">
+            <div class="shopez-mockup">
+              <div class="shopez-store-header">
+                <div class="shopez-logo">
+                  <span class="logo-circle">S</span>
+                  <span>ShopEZ Store</span>
+                </div>
+                <div class="shopez-cart-badge">
+                  <i data-lucide="shopping-bag"></i>
+                  <span>Cart (3)</span>
+                </div>
+              </div>
+              <div class="shopez-product-row">
+                <div class="shopez-item">
+                  <div class="item-img-placeholder">👟</div>
+                  <span class="item-name">Running Pro</span>
+                  <span class="item-price">₹2,499</span>
+                </div>
+                <div class="shopez-item">
+                  <div class="item-img-placeholder">🎧</div>
+                  <span class="item-name">Wireless ANC</span>
+                  <span class="item-price">₹3,999</span>
+                </div>
+              </div>
+              <div class="shopez-status-pill">
+                <span class="upi-dot"></span>
+                <span>UPI Payment &bull; Instant Verification Active</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <div class="project-meta">
+              <button class="project-arrow-btn" aria-label="Inspect project">
+                <i data-lucide="arrow-right"></i>
+              </button>
+              <h3 class="project-name">ShopEZ &mdash; Full-Stack E-Commerce</h3>
+            </div>
+            <p class="project-desc">
+              Modern full-stack e-commerce marketplace and inventory management platform engineered with React, 
+              Node.js/Express, and MongoDB. Features an admin control center with revenue analytics, dynamic product 
+              showcase banners, cart &amp; checkout, and UPI payment reconciliation.
+            </p>
+            <div class="project-tags">
+              <span class="tag">React 18</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Admin Analytics</span>
+              <span class="tag">UPI Integration</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/avinashreddych21/ShopEZ" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>View on GitHub</span>
+                <i data-lucide="external-link"></i>
+              </a>
+              <button class="btn-project-detail" onclick="openProjectModal('shopez')">
+                <span>Architecture Details</span>
+                <i data-lucide="info"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Student Record Management System -->
+        <article class="project-card" data-project="srms">
+          <div class="project-card-banner banner-srms">
+            <div class="table-mockup">
+              <div class="table-header-pill">
+                <i data-lucide="database"></i> Relational Student Analytics
+              </div>
+              <div class="table-rows">
+                <div class="table-row">
+                  <span>REG_ID: 24CSE01</span>
+                  <span>DSA: 9.8</span>
+                  <span class="status-pass">PASS</span>
+                </div>
+                <div class="table-row">
+                  <span>REG_ID: 24CSE02</span>
+                  <span>OOP: 9.4</span>
+                  <span class="status-pass">PASS</span>
+                </div>
+                <div class="table-row">
+                  <span>REG_ID: 24CSE03</span>
+                  <span>DBMS: 9.2</span>
+                  <span class="status-pass">PASS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <div class="project-meta">
+              <button class="project-arrow-btn" aria-label="Inspect project">
+                <i data-lucide="arrow-right"></i>
+              </button>
+              <h3 class="project-name">Student Record Management System</h3>
+            </div>
+            <p class="project-desc">
+              Academic grade analysis and student record tracking utility designed for efficient querying, 
+              record mutations, relational validation, and automated GPA compute cycles.
+            </p>
+            <div class="project-tags">
+              <span class="tag">C++</span>
+              <span class="tag">DBMS Logic</span>
+              <span class="tag">Relational Integrity</span>
+              <span class="tag">Data Validation</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/avinashreddych21" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>View on GitHub</span>
+                <i data-lucide="external-link"></i>
+              </a>
+              <button class="btn-project-detail" onclick="openProjectModal('srms')">
+                <span>Architecture Details</span>
+                <i data-lucide="info"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Ananta — The Clock (Live Interactive Demo) -->
+        <article class="project-card" data-project="ananta">
+          <div class="project-card-banner banner-ananta">
+            <div class="clock-interactive-widget" id="anantaWidget">
+              <div class="clock-display" id="anantaTime">00:00:00</div>
+              <div class="clock-sub" id="anantaDate">ANANTA &bull; PRECISION ENGINE</div>
+              <div class="clock-controls">
+                <button class="clock-pill-btn active" id="clockModeClock">Realtime</button>
+                <button class="clock-pill-btn" id="clockModeTimer">Timer (25m)</button>
+              </div>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <div class="project-meta">
+              <button class="project-arrow-btn" aria-label="Inspect project">
+                <i data-lucide="arrow-right"></i>
+              </button>
+              <h3 class="project-name">Ananta — The Clock</h3>
+            </div>
+            <p class="project-desc">
+              Interactive modern digital chronometer, precision countdown timer, and productivity interface 
+              engineered with fluid requestAnimationFrame event synchronization and responsive CSS styling.
+            </p>
+            <div class="project-tags">
+              <span class="tag">JavaScript ES6+</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Interactive UI</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/avinashreddych21/Ananta---The-Clock" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>Live Repository &amp; Code</span>
+                <i data-lucide="external-link"></i>
+              </a>
+              <button class="btn-project-detail" onclick="openProjectModal('ananta')">
+                <span>Architecture Details</span>
+                <i data-lucide="info"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: Circular Queue Simulation Tool (Interactive) -->
+        <article class="project-card" data-project="queue">
+          <div class="project-card-banner banner-queue">
+            <div class="queue-interactive-widget" id="queueWidget">
+              <div class="queue-title">Low-Level Circular Buffer (FIFO)</div>
+              <div class="queue-slots" id="queueSlots">
+                <div class="slot occupied" data-index="0">42</div>
+                <div class="slot occupied" data-index="1">99</div>
+                <div class="slot occupied" data-index="2">17</div>
+                <div class="slot" data-index="3">-</div>
+                <div class="slot" data-index="4">-</div>
+              </div>
+              <div class="queue-controls">
+                <button class="queue-btn" id="btnEnqueue">+ Enqueue</button>
+                <button class="queue-btn" id="btnDequeue">- Dequeue</button>
+                <button class="queue-btn secondary" id="btnResetQueue">Reset</button>
+              </div>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <div class="project-meta">
+              <button class="project-arrow-btn" aria-label="Inspect project">
+                <i data-lucide="arrow-right"></i>
+              </button>
+              <h3 class="project-name">Circular Queue Implementation</h3>
+            </div>
+            <p class="project-desc">
+              Low-level queue management simulation tool demonstrating contiguous memory allocation, pointer arithmetic, 
+              modulo ring indices, and FIFO synchronization in C with zero memory leaks.
+            </p>
+            <div class="project-tags">
+              <span class="tag">C</span>
+              <span class="tag">Data Structures</span>
+              <span class="tag">Pointer Arithmetic</span>
+              <span class="tag">Memory Allocation</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/avinashreddych21" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>View on GitHub</span>
+                <i data-lucide="external-link"></i>
+              </a>
+              <button class="btn-project-detail" onclick="openProjectModal('queue')">
+                <span>Architecture Details</span>
+                <i data-lucide="info"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="explore-more-row">
+        <a href="https://github.com/avinashreddych21?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn-explore-pill">
+          <span class="dot-bullet">&bull;</span>
+          <span>Explore all GitHub repositories</span>
+          <i data-lucide="external-link"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SKILLS BENTO GRID (Matches Figma Frame 2 — Dark Theme)
+         ======================================================== -->
+    <section class="skills-section" id="skills">
+      <div class="skills-inner">
+
+        <!-- Header -->
+        <div class="skills-header">
+          <span class="section-kicker kicker-dark">ENGINEERING ARSENAL</span>
+          <h2 class="skills-title">Skills that fuel my passion</h2>
+        </div>
+
+        <!-- 13 Modular Bento Grid Cards -->
+        <div class="bento-grid">
+
+          <!-- Bento 1: Front-End Development -->
+          <div class="bento-card bento-fe">
+            <div class="bento-icon-row">
+              <span class="tech-icon html" title="HTML5"><i data-lucide="file-code"></i></span>
+              <span class="tech-icon css" title="CSS3"><i data-lucide="palette"></i></span>
+              <span class="tech-icon js" title="JavaScript">JS</span>
+              <span class="tech-icon bs" title="Bootstrap">B</span>
+            </div>
+            <h3 class="bento-card-title">Front-End Development</h3>
+            <p class="bento-card-text">
+              Building responsive, accessible, and high-performance user interfaces using modern semantics, 
+              responsive grid systems, dynamic DOM manipulation, and modular styling.
+            </p>
+          </div>
+
+          <!-- Bento 2: Programming Languages (C, C++, Java, Python, JS, PHP) -->
+          <div class="bento-card bento-languages">
+            <div class="bento-icon-row">
+              <span class="tech-icon c" title="C">C</span>
+              <span class="tech-icon cpp" title="C++">C++</span>
+              <span class="tech-icon java" title="Java">Java</span>
+              <span class="tech-icon py" title="Python"><i data-lucide="terminal"></i></span>
+              <span class="tech-icon php" title="PHP">PHP</span>
+            </div>
+            <h3 class="bento-card-title">Programming Languages</h3>
+            <p class="bento-card-text">
+              Proficient in problem solving and architecting scalable routines across C, C++, Java, Python, 
+              JavaScript, and PHP with strong algorithmic rigor.
+            </p>
+          </div>
+
+          <!-- Bento: Machine Learning & Generative AI (Dedicated Spotlight Card) -->
+          <div class="bento-card bento-ai">
+            <div class="bento-icon-row">
+              <span class="tech-icon ai" title="Generative AI"><i data-lucide="sparkles"></i></span>
+              <span class="tech-icon ml" title="Machine Learning"><i data-lucide="cpu"></i></span>
+              <span class="tech-icon brain" title="Deep Learning"><i data-lucide="network"></i></span>
+            </div>
+            <h3 class="bento-card-title">Machine Learning &amp; Generative AI</h3>
+            <p class="bento-card-text">
+              Building intelligent applications leveraging modern GenAI paradigms, Large Language Models (LLMs), 
+              prompt engineering, and predictive ML algorithms.
+            </p>
+            <div class="pill-group">
+              <span class="bento-pill ai-pill">Generative AI</span>
+              <span class="bento-pill ai-pill">LLMs &amp; Prompt Engineering</span>
+              <span class="bento-pill ai-pill">Machine Learning Pipelines</span>
+              <span class="bento-pill ai-pill">Neural Networks</span>
+              <span class="bento-pill ai-pill">API Integration &amp; RAG</span>
+            </div>
+          </div>
+
+          <!-- Bento 3: Core Computer Science Concepts (Pills) -->
+          <div class="bento-card bento-core-cs">
+            <h3 class="bento-card-title">Core Computer Science Concepts</h3>
+            <p class="bento-card-text">
+              Demonstrating a strong theoretical and practical foundation in core CS principles:
+            </p>
+            <div class="pill-group">
+              <span class="bento-pill">Data Structures &amp; Algorithms (DSA)</span>
+              <span class="bento-pill">Object-Oriented Programming (OOP)</span>
+              <span class="bento-pill">Design &amp; Analysis of Algorithms (DAA)</span>
+              <span class="bento-pill">Database Management Systems (DBMS)</span>
+              <span class="bento-pill">Computer Organization</span>
+              <span class="bento-pill">System Architecture Basics</span>
+            </div>
+          </div>
+
+          <!-- Bento 4: Database Management -->
+          <div class="bento-card bento-db">
+            <div class="bento-icon-row">
+              <span class="tech-icon db" title="MySQL"><i data-lucide="database"></i></span>
+              <span class="tech-icon mongo" title="MongoDB"><i data-lucide="leaf"></i></span>
+            </div>
+            <h3 class="bento-card-title">Database Management</h3>
+            <p class="bento-card-text">
+              Designing relational database schemas, complex SQL joins, indexing, and maintaining ACID-compliant 
+              transactional integrity across MySQL and foundational NoSQL stores.
+            </p>
+          </div>
+
+          <!-- Bento 5: Academic Excellence (Standout Metric Card) -->
+          <div class="bento-card bento-academic">
+            <div class="academic-badge-row">
+              <span class="gpa-pill">CGPA: 9.35 / 10</span>
+              <span class="academic-year">2024 &mdash; Present</span>
+            </div>
+            <h3 class="bento-card-title">B.Tech in Computer Science &amp; Engineering</h3>
+            <p class="bento-university">SRM University, Amaravati &bull; Andhra Pradesh</p>
+            <p class="bento-card-text">
+              Active coursework in Algorithms, Data Structures, OOP in C++, Relational Databases, and Quantitative Problem Solving.
+            </p>
+          </div>
+
+          <!-- Bento 6: Version Control & Collaboration -->
+          <div class="bento-card bento-git">
+            <div class="bento-icon-row">
+              <span class="tech-icon git" title="Git"><i data-lucide="git-branch"></i></span>
+              <span class="tech-icon gh" title="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </span>
+            </div>
+            <h3 class="bento-card-title">Version Control &amp; Workflow</h3>
+            <p class="bento-card-text">
+              Collaborative Git branches, GitHub pull requests, CI/CD automated contribution workflows, and code hygiene.
+            </p>
+          </div>
+
+          <!-- Bento 7: Secondary & Higher Secondary Education -->
+          <div class="bento-card bento-schooling">
+            <h3 class="bento-card-title">Foundational Education</h3>
+            <ul class="school-list">
+              <li>
+                <strong>SNBP College, Morewadi, Pune</strong>
+                <span class="school-stat">Class XII (CBSE) &bull; 74.8% &bull; 2022&ndash;2024</span>
+              </li>
+              <li>
+                <strong>City International School, Pune</strong>
+                <span class="school-stat">Class X (CBSE) &bull; 82.8% &bull; 2021&ndash;2022</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Bento 8: Personal Development & Soft Skills -->
+          <div class="bento-card bento-soft-skills">
+            <h3 class="bento-card-title">Personal Competencies</h3>
+            <div class="pill-group">
+              <span class="bento-pill">Analytical Problem Solving</span>
+              <span class="bento-pill">Quantitative Aptitude</span>
+              <span class="bento-pill">Time Management</span>
+              <span class="bento-pill">Team Collaboration</span>
+              <span class="bento-pill">Continuous Learning</span>
+            </div>
+          </div>
+
+          <!-- Bento 9: Languages Spoken -->
+          <div class="bento-card bento-languages-spoken">
+            <h3 class="bento-card-title">Multilingual Fluency</h3>
+            <div class="pill-group">
+              <span class="bento-pill lang-pill">English (Professional)</span>
+              <span class="bento-pill lang-pill">Hindi (Fluent)</span>
+              <span class="bento-pill lang-pill">Telugu (Native)</span>
+              <span class="bento-pill lang-pill">Marathi (Conversational)</span>
+            </div>
+          </div>
+
+          <!-- Bento 10: Live GitHub Telemetry -->
+          <div class="bento-card bento-telemetry">
+            <h3 class="bento-card-title">Live GitHub Stats &amp; Telemetry</h3>
+            <p class="bento-card-text">Real-time commit telemetry from @avinashreddych21:</p>
+            <div class="telemetry-badges">
+              <img src="https://komarev.com/ghpvc/?username=avinashreddych21&style=flat-square&color=00D2FF&labelColor=161618&label=VISITOR+TELEMETRY" alt="Profile Telemetry" class="telemetry-img" />
+              <img src="https://img.shields.io/github/stars/avinashreddych21?style=flat-square&color=38BDF8&labelColor=161618&label=STARS&logo=github&logoColor=white" alt="GitHub Stars" class="telemetry-img" />
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================
+         CONTACT SECTION (Matches Figma Bottom Layout)
+         ======================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="contact-container">
+
+        <!-- Typewriter Kicker -->
+        <span class="typewriter-kicker font-mono">That's all for now.</span>
+
+        <!-- Display Headline -->
+        <h2 class="contact-headline">
+          Got an idea or project in mind?<br />
+          <span>Let's talk</span>
+        </h2>
+
+        <!-- Divider Line with Overlapping Electric Blue Circular CTA -->
+        <div class="contact-divider-wrap">
+          <div class="contact-line"></div>
+          <a href="mailto:avinash_chinthalacheruvu@srmap.edu.in" class="blue-circle-cta" id="contactCtaBtn" aria-label="Send Email">
+            <span class="cta-inner-text">Get in touch</span>
+            <i data-lucide="arrow-up-right" class="cta-arrow"></i>
+          </a>
+        </div>
+
+        <!-- Contact Metadata Row -->
+        <div class="contact-metadata-grid">
+          <div class="meta-item">
+            <span class="meta-label">Email</span>
+            <a href="mailto:avinash_chinthalacheruvu@srmap.edu.in" class="meta-val email-val" id="emailCopyTrigger" title="Click to copy email">
+              avinash_chinthalacheruvu@srmap.edu.in
+              <i data-lucide="copy" class="copy-icon"></i>
+            </a>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Phone</span>
+            <a href="tel:+918446556759" class="meta-val">(+91) 84465 56759</a>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Location</span>
+            <span class="meta-val">SRM University, Amaravati &bull; Pune, India</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Socials</span>
+            <div class="social-links-row">
+              <a href="https://www.linkedin.com/in/avinash-reddy-b5ba6833a/" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+              <a href="https://github.com/avinashreddych21" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </a>
+              <a href="assets/docs/Avinash_Reddy_Resume.docx" download="Avinash_Reddy_Resume.docx" class="social-link" title="Resume">
+                <i data-lucide="file-down"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================
+         FOOTER SIGNATURE BANNER (Matches Figma Full-Bleed Inverted Banner)
+         ======================================================== -->
+    <footer class="footer-signature-banner" id="footer">
+      <div class="footer-banner-inner">
+        <div class="footer-top-row">
+          <p class="footer-subtitle">your friendly creative developer</p>
+          <a href="#home" class="footer-arrow-btn" aria-label="Back to Top" title="Back to Top">
+            <i data-lucide="arrow-up"></i>
+          </a>
+        </div>
+        <h1 class="giant-signature-text">Avinashhhhhh</h1>
+        <div class="footer-bottom-row">
+          <span class="footer-copy">&copy; 2026 Chinthalacheruvu Avinash Reddy. Built with precision.</span>
+          <div class="footer-links">
+            <a href="https://github.com/avinashreddych21" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span class="sep">&bull;</span>
+            <a href="https://www.linkedin.com/in/avinash-reddy-b5ba6833a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span class="sep">&bull;</span>
+            <a href="assets/docs/Avinash_Reddy_Resume.docx" download>Resume</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Project Details Modal -->
+  <div class="project-modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="project-modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close Modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-content-body" id="modalContent">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer">
+    <div class="toast-card" id="toastCard">
+      <i data-lucide="check-circle" class="toast-icon"></i>
+      <span class="toast-message" id="toastMessage">Copied to clipboard!</span>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
