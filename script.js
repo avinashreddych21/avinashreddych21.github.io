@@ -505,7 +505,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (emailCopyTrigger) {
     emailCopyTrigger.addEventListener('click', (e) => {
       e.preventDefault();
-      const email = 'avinash_chinthalacheruvu@srmap.edu.in';
+      const email = 'avinashreddych2006@gmail.com';
       navigator.clipboard.writeText(email).then(() => {
         showToast('Email address copied to clipboard!');
         playUiClick(950, 0.08);
